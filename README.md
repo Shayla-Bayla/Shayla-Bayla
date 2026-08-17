@@ -1,8 +1,7 @@
+
 <h1>Hi, I'm Shayla! 
 
 <h2>👨‍💻 Cybersecurity Projects:</h2>
-
-- <b>Observe traffic flow in a routed Network</b>
 
 <h2> Certifications</h2>
 Security+
